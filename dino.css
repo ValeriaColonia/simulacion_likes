@@ -1,0 +1,50 @@
+.container {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.card {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.5rem;
+  max-width: 25rem;
+  width: 100%;
+}
+
+.card-header {
+  text-align: center;
+  font-weight: bold;
+}
+
+.card-header.bg-success {
+  background-color: #198754 !important;
+  color: white;
+}
+
+.card-header.bg-primary {
+  background-color: #0d6efd !important;
+  color: white;
+}
+
+.card-body .btn-like {
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.card-body .btn-like.btn-danger {
+  background-color: #dc3545;
+  color: white;
+  border-color: #dc3545;
+}
+
+#feed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.card-img-top {
+  width: 100%;
+  object-fit: cover;
+}
